@@ -19,13 +19,7 @@ The aim is to predict daily temperature, PM2.5 pollution level, and Energy using
 5. Predict the outputs and calculate MAE, RMSE, and R².
 
 ## Program:
-```
-/*
-Program to implement the Random Forest Algorithm to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data.
-Developed by: M RESHIKA
-RegisterNumber:  212224220079
-*/
-```
+
 ```
 import pandas as pd
 import numpy as np
